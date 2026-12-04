@@ -1,0 +1,10 @@
+Spam Classifier - Balanced Logistic Regression
+----------------------------------------------
+Accuracy: 0.9662
+Precision: 0.8478
+Recall: 0.8931
+F1 Score: 0.8699
+
+Confusion Matrix:
+[[882  21]
+ [ 14 117]]
